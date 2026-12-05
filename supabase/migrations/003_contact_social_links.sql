@@ -7,7 +7,7 @@ WHERE location_subtitle = 'ICT & Tech Hub of Cambodia';
 UPDATE public.social_links
 SET
   url = CASE platform
-    WHEN 'github' THEN 'https://github.com/m0ohwwa'
+    WHEN 'github' THEN 'https://github.com/Ionkn0wusernameyet'
     WHEN 'spotify' THEN 'https://open.spotify.com/user/31sj6qilthrxosnupbydd2auvnuq'
     WHEN 'instagram' THEN 'https://www.instagram.com/kkgum_/'
     WHEN 'facebook' THEN 'https://web.facebook.com/mcdonalddeu'
@@ -23,7 +23,7 @@ WHERE (platform = 'github' AND url = 'https://github.com/')
    OR (platform = 'facebook' AND url IN ('https://facebook.com/', 'https://facebook.com'));
 
 INSERT INTO public.social_links (platform, label, url, placement, display_order, status)
-SELECT 'github', 'GitHub', 'https://github.com/m0ohwwa', 'both', 5, 'published'
+SELECT 'github', 'GitHub', 'https://github.com/Ionkn0wusernameyet', 'both', 5, 'published'
 WHERE NOT EXISTS (
   SELECT 1 FROM public.social_links WHERE platform = 'github'
 );
